@@ -1,0 +1,7 @@
+customtkinter
+Pillow
+exifread
+hachoir
+pyinstaller
+opencv-python
+pillow-heif
