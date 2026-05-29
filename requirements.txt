@@ -5,3 +5,4 @@ hachoir
 pyinstaller
 opencv-python
 pillow-heif
+pymupdf

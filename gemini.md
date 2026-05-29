@@ -18,6 +18,7 @@ MomentFlow adalah alat bantu kurasi media (foto/video) untuk memisahkan file yan
 ## 🛠️ Key Logic: Metadata Extraction
 - **Photos (.jpg, .png, .heic):** Menggunakan `exifread` dan fallback ke `Pillow` EXIF tags.
 - **Videos (.mp4, .mov, etc):** Menggunakan `hachoir` untuk membaca `creation_date`.
+- **PDFs (.pdf):** Menggunakan `PyMuPDF` (fitz) untuk pratinjau halaman pertama.
 - **Fallback:** Menggunakan `os.path.getmtime` jika metadata tidak ditemukan.
 
 ## 📂 File Organization Strategy
